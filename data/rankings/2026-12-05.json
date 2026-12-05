@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-05",
+  "keywords": {
+    "accessibility checker": {
+      "siteimprove": 1,
+      "silktide": 4,
+      "webyes": null,
+      "accessible_web_helper": null,
+      "browserstack": null,
+      "axe_devtools": null,
+      "wave": null
+    },
+    "web accessibility checker": {
+      "siteimprove": 2,
+      "wave": 3,
+      "silktide": 10,
+      "webyes": null,
+      "accessible_web_helper": null,
+      "browserstack": null,
+      "axe_devtools": null
+    },
+    "WCAG checker": {
+      "webyes": null,
+      "silktide": null,
+      "siteimprove": null,
+      "accessible_web_helper": null,
+      "browserstack": null,
+      "axe_devtools": null,
+      "wave": null
+    },
+    "accessibility audit": {
+      "webyes": null,
+      "silktide": null,
+      "siteimprove": null,
+      "accessible_web_helper": null,
+      "browserstack": null,
+      "axe_devtools": null,
+      "wave": null
+    },
+    "ADA compliance checker": {
+      "siteimprove": 3,
+      "wave": 6,
+      "webyes": null,
+      "silktide": null,
+      "accessible_web_helper": null,
+      "browserstack": null,
+      "axe_devtools": null
+    },
+    "color contrast checker": {
+      "webyes": null,
+      "silktide": null,
+      "siteimprove": null,
+      "accessible_web_helper": null,
+      "browserstack": null,
+      "axe_devtools": null,
+      "wave": null
+    },
+    "accessibility testing": {
+      "axe_devtools": 2,
+      "siteimprove": 3,
+      "wave": 4,
+      "webyes": null,
+      "silktide": null,
+      "accessible_web_helper": null,
+      "browserstack": null
+    },
+    "screen reader test": {
+      "wave": 4,
+      "silktide": 5,
+      "browserstack": 7,
+      "webyes": null,
+      "siteimprove": null,
+      "accessible_web_helper": null,
+      "axe_devtools": null
+    },
+    "accessibility validator": {
+      "siteimprove": 2,
+      "webyes": null,
+      "silktide": null,
+      "accessible_web_helper": null,
+      "browserstack": null,
+      "axe_devtools": null,
+      "wave": null
+    },
+    "ARIA checker": {
+      "wave": 3,
+      "webyes": null,
+      "silktide": null,
+      "siteimprove": null,
+      "accessible_web_helper": null,
+      "browserstack": null,
+      "axe_devtools": null
+    },
+    "web accessibility tool": {
+      "wave": 1,
+      "axe_devtools": 2,
+      "siteimprove": 4,
+      "accessible_web_helper": 5,
+      "silktide": 6,
+      "webyes": null,
+      "browserstack": null
+    },
+    "WCAG compliance checker": {
+      "wave": 10,
+      "webyes": null,
+      "silktide": null,
+      "siteimprove": null,
+      "accessible_web_helper": null,
+      "browserstack": null,
+      "axe_devtools": null
+    },
+    "accessibility analyzer": {
+      "wave": 2,
+      "siteimprove": 3,
+      "axe_devtools": 6,
+      "browserstack": 10,
+      "webyes": null,
+      "silktide": null,
+      "accessible_web_helper": null
+    },
+    "accessibility extension": {
+      "wave": 1,
+      "siteimprove": 2,
+      "accessible_web_helper": 3,
+      "axe_devtools": 4,
+      "silktide": 9,
+      "webyes": null,
+      "browserstack": null
+    },
+    "disability checker": {
+      "siteimprove": 2,
+      "silktide": 9,
+      "webyes": null,
+      "accessible_web_helper": null,
+      "browserstack": null,
+      "axe_devtools": null,
+      "wave": null
+    }
+  }
+}
